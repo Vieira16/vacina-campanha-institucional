@@ -1,0 +1,6 @@
+.nav { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.brand { display:flex; align-items:center; gap:10px; }
+.logo { width:48px; height:48px; background:#0b63b8; color:white; display:flex; align-items:center; justify-content:center; border-radius:6px; font-weight:800; }
+.links { display:flex; gap:14px; align-items:center; }
+.link { color:#0f172a; font-weight:600; }
+@media(max-width:700px){ .links { display:none; } }

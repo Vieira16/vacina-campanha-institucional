@@ -1,0 +1,6 @@
+.hero { display:flex; flex-direction:column; gap:18px; padding:28px; border-radius:10px; background: linear-gradient(180deg, #ffffff, #f8fafc); }
+.title { font-size:28px; font-weight:800; margin:0; color:#0b2e57; }
+.lead { margin:0; color:#475569; }
+.hero-grid { display:flex; flex-direction:column; gap:12px; }
+@media(min-width:800px){ .hero { flex-direction:row; align-items:center; justify-content:space-between; } .hero-grid { max-width:56%; } }
+.illustration { width:240px; height:140px; border-radius:8px; background:#e6eefc; display:flex; align-items:center; justify-content:center; color:#0b63b8; font-weight:700; }

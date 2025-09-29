@@ -1,0 +1,5 @@
+.grid { display:grid; grid-template-columns:1fr; gap:12px; }
+@media(min-width:768px){ .grid{ grid-template-columns: repeat(3, 1fr); } }
+.item { padding:16px; background:#fff; border-radius:8px; box-shadow:0 4px 12px rgba(2,6,23,0.04); }
+.item h4 { margin:0 0 6px 0; font-weight:700; color:#0b2e57; }
+.item p { margin:0; color:#475569; font-size:14px; }
